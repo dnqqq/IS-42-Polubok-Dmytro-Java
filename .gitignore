@@ -1,0 +1,13 @@
+# IDE / build
+.idea/
+*.iml
+.vscode/
+.gradle/
+build/
+target/
+out/
+.kotlin/
+
+# не потрібні в репозиторії
+*.docx
+*.zip
